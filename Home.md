@@ -8,10 +8,9 @@ Welcome to the Agile_Demo wiki!
 * Liten – det ska inte vara en utmaning som tar längre tid än en sprint
 * Testbar – det ska vara tydligt när den är avklarad så att den går att testa
 
-
-
-## Issue template
-
+# Issue templates
+## User Story
+```
 ### Varför:
 För att XXX
 
@@ -21,3 +20,13 @@ Använd XXX framework
 
 ### Tidsestimering: (h)
 XX h
+```
+
+## Bug report
+```
+### Hur kan man återskapa buggen:
+
+### Bildbevis:
+
+### Lösningsförslag:
+```
