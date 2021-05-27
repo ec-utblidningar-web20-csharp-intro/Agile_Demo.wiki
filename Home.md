@@ -8,6 +8,12 @@ Welcome to the Agile_Demo wiki!
 * Liten – det ska inte vara en utmaning som tar längre tid än en sprint
 * Testbar – det ska vara tydligt när den är avklarad så att den går att testa
 
+## Definition of Done (när är en issue klar)
+* Tester skrivna
+* Tester gröna
+* Feature dokumenterad (om dokumentation behövs)
+* Har blivit reviewad och godkänd av minst en kollega
+
 # Issue templates
 ## User Story
 ```
